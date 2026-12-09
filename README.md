@@ -10,7 +10,7 @@
 Todas são <b>gratuitas e abertas</b>, sem cadastro e sem planos pagos — e os seus dados ficam no seu aparelho.</p>
 
 <p align="center">
-<a href="https://oliveiracarlosadv.github.io/Lex-Tecnologias/lex-calendario.html"><img src="assets/img/icones/calendario.png" width="44" alt="Lex Calendário" title="Lex Calendário"></a>&nbsp;<a href="https://oliveiracarlosadv.github.io/Lex-Tecnologias/lex-detetive.html"><img src="assets/img/icones/detetive.png" width="44" alt="Lex Detetive" title="Lex Detetive"></a>&nbsp;<a href="https://oliveiracarlosadv.github.io/Lex-Tecnologias/lex-audio.html"><img src="assets/img/icones/audio.png" width="44" alt="Lex Audio" title="Lex Audio"></a>&nbsp;<a href="https://oliveiracarlosadv.github.io/Lex-Tecnologias/talkencript.html"><img src="assets/img/icones/talkencript.png" width="44" alt="TalkEncript" title="TalkEncript"></a>&nbsp;<a href="https://oliveiracarlosadv.github.io/Lex-Tecnologias/lex-messenger.html"><img src="assets/img/icones/messenger.png" width="44" alt="Lex Messenger" title="Lex Messenger"></a>&nbsp;<a href="https://oliveiracarlosadv.github.io/Lex-Tecnologias/nao-esquece-adv.html"><img src="assets/img/icones/nao-esquece.png" width="44" alt="Não Esquece Adv" title="Não Esquece Adv"></a>&nbsp;<a href="https://oliveiracarlosadv.github.io/Lex-Tecnologias/lex-vade-mecum.html"><img src="assets/img/icones/vade-mecum.png" width="44" alt="Lex Vade Mecum" title="Lex Vade Mecum"></a>&nbsp;<a href="https://oliveiracarlosadv.github.io/Lex-Tecnologias/inteligencia-claude.html"><img src="assets/img/icones/inteligencia-claude.png" width="44" alt="Inteligência Claude" title="Inteligência Claude"></a>&nbsp;<a href="https://oliveiracarlosadv.github.io/Lex-Tecnologias/pjecalc-mac.html"><img src="assets/img/icones/pjecalc.png" width="44" alt="PJe-Calc Cidadão para Mac" title="PJe-Calc Cidadão para Mac"></a>&nbsp;<a href="https://oliveiracarlosadv.github.io/Lex-Tecnologias/okena.html"><img src="assets/img/icones/okena.png" width="44" alt="OKENA" title="OKENA"></a>&nbsp;<a href="https://oliveiracarlosadv.github.io/Lex-Tecnologias/arandu.html"><img src="assets/img/icones/arandu.png" width="44" alt="ARANDU" title="ARANDU"></a>
+<a href="https://oliveiracarlosadv.github.io/Lex-Tecnologias/lex-calendario.html"><img src="assets/img/icones/calendario.png" width="44" alt="Lex Calendário" title="Lex Calendário"></a>&nbsp;<a href="https://oliveiracarlosadv.github.io/Lex-Tecnologias/lex-detetive.html"><img src="assets/img/icones/detetive.png" width="44" alt="Lex Detetive" title="Lex Detetive"></a>&nbsp;<a href="https://oliveiracarlosadv.github.io/Lex-Tecnologias/lex-audio.html"><img src="assets/img/icones/audio.png" width="44" alt="Lex Audio" title="Lex Audio"></a>&nbsp;<a href="https://oliveiracarlosadv.github.io/Lex-Tecnologias/talkencript.html"><img src="assets/img/icones/talkencript.png" width="44" alt="TalkEncript" title="TalkEncript"></a>&nbsp;<a href="https://oliveiracarlosadv.github.io/Lex-Tecnologias/lex-messenger.html"><img src="assets/img/icones/messenger.png" width="44" alt="Lex Messenger" title="Lex Messenger"></a>&nbsp;<a href="https://oliveiracarlosadv.github.io/Lex-Tecnologias/nao-esquece-adv.html"><img src="assets/img/icones/nao-esquece.png" width="44" alt="Não Esquece Adv" title="Não Esquece Adv"></a>&nbsp;<a href="https://oliveiracarlosadv.github.io/Lex-Tecnologias/lex-pay.html"><img src="assets/img/icones/lexpay.png" width="44" alt="Lex Pay" title="Lex Pay"></a>&nbsp;<a href="https://oliveiracarlosadv.github.io/Lex-Tecnologias/lex-vade-mecum.html"><img src="assets/img/icones/vade-mecum.png" width="44" alt="Lex Vade Mecum" title="Lex Vade Mecum"></a>&nbsp;<a href="https://oliveiracarlosadv.github.io/Lex-Tecnologias/inteligencia-claude.html"><img src="assets/img/icones/inteligencia-claude.png" width="44" alt="Inteligência Claude" title="Inteligência Claude"></a>&nbsp;<a href="https://oliveiracarlosadv.github.io/Lex-Tecnologias/pjecalc-mac.html"><img src="assets/img/icones/pjecalc.png" width="44" alt="PJe-Calc Cidadão para Mac" title="PJe-Calc Cidadão para Mac"></a>&nbsp;<a href="https://oliveiracarlosadv.github.io/Lex-Tecnologias/okena.html"><img src="assets/img/icones/okena.png" width="44" alt="OKENA" title="OKENA"></a>&nbsp;<a href="https://oliveiracarlosadv.github.io/Lex-Tecnologias/arandu.html"><img src="assets/img/icones/arandu.png" width="44" alt="ARANDU" title="ARANDU"></a>
 </p>
 
 ---
@@ -21,6 +21,7 @@ Todas são <b>gratuitas e abertas</b>, sem cadastro e sem planos pagos — e os 
 |:-:|---|---|
 | 📅 | Não perder prazos e organizar a agenda | <a href="https://oliveiracarlosadv.github.io/Lex-Tecnologias/lex-calendario.html"><img src="assets/img/icones/calendario.png" width="20" align="center" alt=""></a> **[Lex Calendário](https://github.com/oliveiracarlosadv/Lex-Calendario/releases/latest)** |
 | 🔔 | Ser avisado de intimações pelo meu nome e OAB | <a href="https://oliveiracarlosadv.github.io/Lex-Tecnologias/nao-esquece-adv.html"><img src="assets/img/icones/nao-esquece.png" width="20" align="center" alt=""></a> **[Não Esquece Adv](https://oliveiracarlosadv.github.io/nao-esquece-adv/)** |
+| 💰 | Cobrar honorários parcelados com boletos via Pix | <a href="https://oliveiracarlosadv.github.io/Lex-Tecnologias/lex-pay.html"><img src="assets/img/icones/lexpay.png" width="20" align="center" alt=""></a> **[Lex Pay](https://oliveiracarlosadv.github.io/LexPay/)** |
 | 🔎 | Pesquisar e monitorar pessoas, empresas e processos | <a href="https://oliveiracarlosadv.github.io/Lex-Tecnologias/lex-detetive.html"><img src="assets/img/icones/detetive.png" width="20" align="center" alt=""></a> **[Lex Detetive](https://oliveiracarlosadv.github.io/Lex-Detetive/app/)** |
 | 📚 | Consultar leis com o texto oficial atualizado | <a href="https://oliveiracarlosadv.github.io/Lex-Tecnologias/lex-vade-mecum.html"><img src="assets/img/icones/vade-mecum.png" width="20" align="center" alt=""></a> **[Lex Vade Mecum](https://oliveiracarlosadv.github.io/Lex-Vade-Mecum/)** |
 | 🎙️ | Transformar áudios em texto, sem internet | <a href="https://oliveiracarlosadv.github.io/Lex-Tecnologias/lex-audio.html"><img src="assets/img/icones/audio.png" width="20" align="center" alt=""></a> **[Lex Audio](https://github.com/oliveiracarlosadv/LexAudio/releases/latest)** |
@@ -125,6 +126,20 @@ Nenhuma intimação passa despercebida.
 <tr>
 <td width="50%" valign="top">
 
+<img src="assets/img/icones/lexpay.png" width="64" align="left" alt="">
+
+### Lex Pay
+<br clear="left">
+
+<sub>Aplicativo web · Navegador (computador e celular), instalável como app</sub>
+
+Boletos de cobrança pagos somente via Pix: parcele seus honorários e emita todos os boletos em PDF de uma vez.
+
+<a href="https://oliveiracarlosadv.github.io/LexPay/"><img src="assets/img/readme/botao-lex-pay.svg" alt="Abrir no navegador: Lex Pay"></a>&nbsp; <a href="https://oliveiracarlosadv.github.io/Lex-Tecnologias/lex-pay.html">Telas e manual</a>
+
+</td>
+<td width="50%" valign="top">
+
 <img src="assets/img/icones/vade-mecum.png" width="64" align="left" alt="">
 
 ### Lex Vade Mecum
@@ -137,6 +152,8 @@ Leis brasileiras com o texto oficial sempre atualizado e a análise de cada arti
 <a href="https://oliveiracarlosadv.github.io/Lex-Vade-Mecum/"><img src="assets/img/readme/botao-lex-vade-mecum.svg" alt="Abrir no navegador: Lex Vade Mecum"></a>&nbsp; <a href="https://oliveiracarlosadv.github.io/Lex-Tecnologias/lex-vade-mecum.html">Telas e manual</a>
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <img src="assets/img/icones/inteligencia-claude.png" width="64" align="left" alt="">
@@ -151,6 +168,7 @@ Biblioteca de skills para o Claude voltadas à advocacia: instale uma vez e o Cl
 <a href="https://github.com/oliveiracarlosadv/InteligenciaClaude/releases/latest/download/todas-as-skills.zip"><img src="assets/img/readme/botao-inteligencia-claude.svg" alt="Baixar grátis: Inteligência Claude"></a>&nbsp; <a href="https://oliveiracarlosadv.github.io/Lex-Tecnologias/inteligencia-claude.html">Telas e manual</a>
 
 </td>
+<td width="50%"></td>
 </tr>
 </table>
 
