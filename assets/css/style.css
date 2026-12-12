@@ -235,3 +235,27 @@ summary { cursor: pointer; font-weight: 600; padding: 14px 0; }
 .rodape .logo { width: 150px; margin-bottom: 14px; }
 .rodape .base { border-top: 1px solid var(--linha); margin-top: 40px; padding-top: 20px; font-size: 13px; }
 @media (max-width: 600px) { .cabeca-sistema img { width: 68px; height: 68px; border-radius: 18px; } .cabeca-sistema h1 { font-size: 34px; } }
+
+/* ---------- Release do criador (página inicial) ---------- */
+.release-criador { padding: clamp(24px, 4vw, 48px) 0 clamp(48px, 7vw, 88px); }
+.release-grade { display: grid; grid-template-columns: 240px 1fr; gap: clamp(28px, 5vw, 64px); align-items: start; padding: clamp(24px, 4vw, 48px); border: 1px solid var(--linha); border-radius: 28px; background: var(--cartao); box-shadow: var(--sombra); }
+.release-foto { margin: 0; position: sticky; top: 96px; }
+.release-foto img { width: 100%; border-radius: 22px; aspect-ratio: 1; object-fit: cover; }
+.release-foto figcaption { margin-top: 14px; display: grid; gap: 2px; }
+.release-foto figcaption strong { font-size: 15px; }
+.release-foto figcaption span { font-size: 13.5px; color: var(--suave); }
+.release-texto h2 { font-size: clamp(24px, 3vw, 34px); max-width: 720px; }
+.release-texto p { color: var(--suave); max-width: 720px; }
+.release-abre { color: var(--texto) !important; font-size: 17.5px; }
+.motivos { list-style: none; padding: 0; margin: 28px 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+.motivos li { padding: 16px 18px; border-radius: 16px; background: var(--superficie); display: grid; gap: 4px; }
+.motivos strong { font-size: 15.5px; }
+.motivos span { font-size: 14.5px; color: var(--suave); line-height: 1.5; }
+.release-assina { font-weight: 600; color: var(--texto) !important; margin: 0; }
+@media (max-width: 820px) {
+  .release-grade { grid-template-columns: 1fr; }
+  .release-foto { position: static; display: grid; grid-template-columns: 96px 1fr; gap: 16px; align-items: center; }
+  .release-foto img { aspect-ratio: 1; border-radius: 50%; }
+  .release-foto figcaption { margin: 0; }
+  .motivos { grid-template-columns: 1fr; }
+}
